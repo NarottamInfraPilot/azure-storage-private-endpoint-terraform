@@ -1,0 +1,1 @@
+# azure-storage-private-endpoint-terraform
